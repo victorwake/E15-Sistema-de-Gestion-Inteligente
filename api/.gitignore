@@ -1,0 +1,70 @@
+# Python / FastAPI / Flask / Django-like backend
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+.eggs/
+.Python
+pip-log.txt
+pip-delete-this-directory.txt
+build/
+dist/
+*.egg
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.pyre/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+
+# Virtual envs
+.venv/
+venv/
+env/
+ENV/
+
+# Environment variables / secrets
+.env
+.env.*
+!.env.example
+
+# Database / local data
+*.sqlite3
+*.db
+*.db-journal
+postgres-data/
+mysql-data/
+
+# Alembic / runtime generated files
+alembic/versions/*.pyc
+*.log
+logs/
+
+# IDEs and editors
+.vscode/
+.idea/
+.cursor/
+*.swp
+*.swo
+*.orig
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Docker local data if generated
+*.tar
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Project-specific generated content
+documents/generated/
+uploads/
+media/
